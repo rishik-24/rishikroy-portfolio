@@ -28,9 +28,9 @@ const HeroSec = () => {
           Rishik Roy
         </div>
       </div>
-      <div className="mt-6 space-y-4 text-sm text-gray-400">
+      <div className="mt-4 space-y-4 text-sm text-gray-400">
         <div className="">
-          Hello. I&apos;m Rishik, a 23yo Frontend Web & Mobile App Developer
+          Hello. I&apos;m Rishik, a 24 years Frontend Web & Mobile App Developer
           based in Kolkata, India.
         </div>
         <div className="">
@@ -64,16 +64,14 @@ const HeroSec = () => {
         </a>
       </div>
 
-      <Separator className="mt-3 bg-gray-800" />
+      <Separator className="mt-3 border-dashed" />
       <div className="flex flex-col gap-4 text-sm text-gray-300">
         <div className="">Where to find me (digitally) if you wish to</div>
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          <Link
-            href={"https://www.linkedin.com/in/rishik-roy-7828093ab/"}
-            className="">
+          <Link href={"https://www.linkedin.com/in/rishik-roy-7828093ab/"}>
             <Button
               variant="outline"
-              className="w-full">
+              className="w-full cursor-pointer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -96,7 +94,7 @@ const HeroSec = () => {
             className="">
             <Button
               variant="outline"
-              className="w-full">
+              className="w-full cursor-pointer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -118,12 +116,10 @@ const HeroSec = () => {
               Github
             </Button>
           </Link>
-          <Link
-            href={"https://x.com/i_am_Rik_?t=LjCL_PhvDnq-6EjOQ_EIhg&s=08 "}
-            className="">
+          <Link href={"https://x.com/i_am_Rik_?t=LjCL_PhvDnq-6EjOQ_EIhg&s=08 "}>
             <Button
               variant="outline"
-              className="w-full">
+              className="w-full cursor-pointer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"

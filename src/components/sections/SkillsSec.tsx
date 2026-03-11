@@ -270,6 +270,16 @@ const SkillsSec = () => {
           />
           MySQL
         </Button>
+        <Button variant="outline">
+          <Image
+            src="/icons/SQLite.png"
+            alt="react"
+            width={18}
+            height={18}
+            className="rounded-full"
+          />
+          SQLite
+        </Button>
       </div>
 
       <div className="tracking-widest text-gray-400">

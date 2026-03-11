@@ -4,7 +4,10 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Rishik Roy Portfolio",
-  description: "",
+  description: "A Developer Portfolio by Rishik Roy",
+  icons: {
+    icon: "/mypic.jpg",
+  },
 };
 
 const page = () => {
