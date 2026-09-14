@@ -54,7 +54,7 @@ const HeroSec = () => {
         </div>
 
         <a
-          href="/resume/MyResume.pdf"
+          href="/resume/RishikRoyUpdatedCV.pdf"
           target="_blank">
           <Button
             variant="outline"
