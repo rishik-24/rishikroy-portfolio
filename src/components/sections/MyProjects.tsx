@@ -26,6 +26,22 @@ const projectInfo = [
     githubLink:
       "https://github.com/rishik-24/Expo-React-Native-Starter-Template",
   },
+  {
+    id: 3,
+    pic: "/project-3.png",
+    title: "A Real Estate Marketting Website – Sristi Aadhira Developers",
+    description:
+      "A responsive real estate marketing website built with Next.js, showcasing properties, amenities, and company information. Features a modern design, smooth navigation, and optimized performance for an engaging user experience.",
+    githubLink: "",
+  },
+  {
+    id: 4,
+    pic: "/project-4.png",
+    title: "A Food ordering app – Hatari",
+    description:
+      "A responsive food ordering app built with React Native and Expo, showcasing a variety of dishes, seamless ordering process, and optimized performance for an engaging user experience. For Android and iOS platforms, with a focus on modern UI/UX and smooth navigation.",
+    githubLink: "https://github.com/rishik-24/hatari-rebuild",
+  },
 ];
 
 const MyProjects = () => {
@@ -46,7 +62,7 @@ const MyProjects = () => {
                   alt={project.title}
                   width={300}
                   height={300}
-                  className="h-auto w-auto rounded-2xl"
+                  className="h-56 w-auto rounded-2xl"
                 />
                 <div className="flex items-center justify-between px-2">
                   <div className="text-xl font-bold">{project.title}</div>
