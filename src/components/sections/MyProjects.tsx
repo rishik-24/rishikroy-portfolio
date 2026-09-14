@@ -19,12 +19,11 @@ const projectInfo = [
   },
   {
     id: 2,
-    pic: "/project-2.png",
-    title: "Expo React Native Starter Template",
+    pic: "/project-5.png",
+    title: "Staff Management website - Next.js",
     description:
-      "A modern and scalable Expo + React Native starter template designed to kick-start mobile app development. Comes with a clean project structure, TypeScript support, and developer-friendly setup for building production-ready apps faster.",
-    githubLink:
-      "https://github.com/rishik-24/Expo-React-Native-Starter-Template",
+      "A modern and scalable Next.js application for managing staff information, schedules, and performance metrics. Features a clean UI, responsive design, and seamless integration with backend services.",
+    githubLink: "https://vetansutra.com/",
   },
   {
     id: 3,
