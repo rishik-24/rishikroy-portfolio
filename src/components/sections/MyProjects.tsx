@@ -56,15 +56,19 @@ const MyProjects = () => {
               key={project.id}
               className="bg-gray-900">
               <CardContent className="flex flex-col gap-4">
-                <Image
-                  src={project.pic}
-                  alt={project.title}
-                  width={300}
-                  height={300}
-                  className="h-56 w-auto rounded-2xl"
-                />
+                <div className="aspect-video w-full overflow-hidden rounded-2xl">
+                  <Image
+                    src={project.pic}
+                    alt={project.title}
+                    width={1280}
+                    height={720}
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+
                 <div className="flex items-center justify-between px-2">
                   <div className="text-xl font-bold">{project.title}</div>
+
                   <a
                     href={project.githubLink}
                     target="_blank"
@@ -77,6 +81,7 @@ const MyProjects = () => {
                     </Button>
                   </a>
                 </div>
+
                 <div className="text-sm text-gray-400">
                   {project.description}
                 </div>

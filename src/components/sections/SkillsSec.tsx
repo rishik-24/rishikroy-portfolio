@@ -373,6 +373,31 @@ const SkillsSec = () => {
           React Native
         </Button>
       </div>
+
+      <div className="tracking-widest text-gray-400">{"< Deployment />"}</div>
+
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <Button variant="outline">
+          <Image
+            src="/icons/netlify-icon.png"
+            alt="netlify"
+            width={18}
+            height={18}
+            className="rounded-full"
+          />
+          Netlify
+        </Button>
+        <Button variant="outline">
+          <Image
+            src="/icons/vercel.png"
+            alt="vercel"
+            width={18}
+            height={18}
+            className="rounded-full"
+          />
+          Vercel
+        </Button>
+      </div>
     </>
   );
 };
